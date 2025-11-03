@@ -1,0 +1,11 @@
+langchain
+python-dotenv
+langchain-openai
+beautifulsoup4
+langchain_community
+streamlit
+langchain_groq
+langchain_core
+fastapi
+uvicorn
+langserve
